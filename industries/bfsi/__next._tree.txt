@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1hpq7ss4y4qxv.css","style"]
+:HL["/_next/static/chunks/1xm1--3q27zw0.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1wy2rlzitcun2.css","style"]
 :HL["/_next/static/chunks/3-3-um1v0vinh.css","style"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"bfsi","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"industries","h":96,"c":"$Q2"}]]
-0:{"b":"XnFjW68KcFpGVikndIiDn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gDdmm94nf6qlny8mk1JkH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
