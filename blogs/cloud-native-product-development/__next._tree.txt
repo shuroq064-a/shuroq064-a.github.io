@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3t6axvt8ijfw-.css","style"]
+:HL["/_next/static/chunks/42wwkt7dg601q.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1wy2rlzitcun2.css","style"]
 :HL["/_next/static/chunks/3-3-um1v0vinh.css","style"]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"cloud-native-product-development","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blogs","h":96,"c":"$Q2"}]]
-0:{"b":"ffqVeTkipU_guhI7aWEjv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cWRHwL5LKzYlGfjZO1THO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
