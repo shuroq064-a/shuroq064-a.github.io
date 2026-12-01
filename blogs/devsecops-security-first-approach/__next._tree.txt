@@ -1,11 +1,10 @@
 :HL["/_next/static/chunks/1xm1--3q27zw0.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/1wy2rlzitcun2.css","style"]
-:HL["/_next/static/chunks/3-3-um1v0vinh.css","style"]
-:HL["/_next/static/chunks/1onrz686a3dxa.css","style"]
+:HL["/_next/static/chunks/3i084fvgny23x.css","style"]
+:HL["/_next/static/chunks/0bbkf3cq8ee0l.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 :HL["/media/people/daniel-kim.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"devsecops-security-first-approach","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blogs","h":96,"c":"$Q2"}]]
-0:{"b":"O-iTUellZMIalwHKXLZIP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rgIJZs6EMSUhXBi4Fusoz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
