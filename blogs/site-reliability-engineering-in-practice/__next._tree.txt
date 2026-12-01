@@ -1,10 +1,10 @@
 :HL["/_next/static/chunks/16icas-00pmtf.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1pp_9_onfn-f3.css","style"]
-:HL["/_next/static/chunks/1v24j1tz2h-sd.css","style"]
+:HL["/_next/static/chunks/2298a_e5uaki-.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 :HL["/media/people/sofia-ramirez.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"site-reliability-engineering-in-practice","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blogs","h":96,"c":"$Q2"}]]
-0:{"b":"zezSyNtSzD-qd2j8qXuHk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"TCE0wC43AFYftjsGyQC6n","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
