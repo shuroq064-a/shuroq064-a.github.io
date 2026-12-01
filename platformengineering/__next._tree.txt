@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/16icas-00pmtf.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/1cala_fp0kmfl.css","style"]
-:HL["/_next/static/chunks/1ixj2_t5fyuht.css","style"]
+:HL["/_next/static/chunks/1pp_9_onfn-f3.css","style"]
+:HL["/_next/static/chunks/1v24j1tz2h-sd.css","style"]
 :HL["/_next/static/chunks/0hmklbr8jrm9q.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"platformengineering","h":96,"c":"$Q2"}]]
-0:{"b":"bV0BVyHihJ5SdyLa9LlEn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zezSyNtSzD-qd2j8qXuHk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
