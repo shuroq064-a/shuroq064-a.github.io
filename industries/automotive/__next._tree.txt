@@ -1,9 +1,9 @@
-:HL["/_next/static/chunks/41z_yft-c9v3-.css","style"]
+:HL["/_next/static/chunks/389gm7rmg_a-g.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/1e88fy970067p.css","style"]
-:HL["/_next/static/chunks/2fl7v7vivm5li.css","style"]
+:HL["/_next/static/chunks/0uv_-uiiyi3gz.css","style"]
+:HL["/_next/static/chunks/0gl43db_4u_09.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"automotive","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"industries","h":96,"c":"$Q2"}]]
-0:{"b":"4Y55Mgs5sm3OZ-x5WnCIQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"pVY1LdnxPBmJHawTsdSJb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
